@@ -1,5 +1,3 @@
-# Response Handler
-
 A Response Handler is the workhorse of Unchained. All requests will handled by implementations of this protocol.
 
 ## Basic Structure
