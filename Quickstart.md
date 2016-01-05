@@ -4,7 +4,7 @@ This document is a very rough overview of how to start a new project with Unchai
 
 ## Installation
 
-Please go on read [2. Installation](install.html) and then return here.
+Please go on read [2. Installation](Installation) and then return here.
 
 ## The web application
 
@@ -146,4 +146,4 @@ As you can see the session middleware just created a fresh session for the user 
 
 ## Further reading
 
-Just read on in [3. Configuration](config.html) for more information or look into the source code of Unchained (all functionality is documented there too).
+Just read on in [3. Configuration](Configuration) for more information or look into the source code of Unchained (all functionality is documented there too).
