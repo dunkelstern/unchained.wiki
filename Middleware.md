@@ -1,5 +1,3 @@
-# Middleware
-
 Middleware are all classes that are inserted into all request and response handling. Middleware will be executed in the order that is defined in the configuration for all requests that Unchained will process.
 
 ## How it works
