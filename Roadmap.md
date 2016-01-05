@@ -2,6 +2,7 @@ Basically a TODO list
 
 ## In progress
 
+- Create working demo project
 - Database backend (we'll need at least SQLite and PostgreSQL, probably MySQL)
 - Configuration for DB backends
 
@@ -17,6 +18,7 @@ Basically a TODO list
 - SSL/TLS
 - Session timeouts
 - Markdown renderer
+- Test the hell out of it
 
 ## Done
 
