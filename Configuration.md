@@ -70,7 +70,7 @@ If you want to support browser forms add at least the following after `SessionMi
 - `URLEncodedPostMiddleware()`
 - `MultipartPostMiddleware()`
 
-See [5. Middleware](middleware.html) for further information.
+See [5. Middleware](Middleware) for further information.
 
 ## `routes` URL routing
 
