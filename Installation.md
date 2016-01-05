@@ -1,5 +1,3 @@
-# Installation
-
 Installation is done in 3 relatively simple steps:
 
 1. Install Swift
