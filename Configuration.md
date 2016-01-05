@@ -1,5 +1,3 @@
-# Configuration
-
 Unchained configuration has to be a class that implements the `UnchainedConfig` protocol.
 
 For most settings a default implementation is provided as a protocol extension but there are at least 4 things that have to be overridden by your implementation:
