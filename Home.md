@@ -6,7 +6,7 @@ The aim of this framework is implementing a complete Web-Application stack in Sw
 
 ## Table of contents
 
-1. [Quickstart](quickstart.html)
+1. [Quickstart](Quickstart)
     - Install
     - Web application structure
     - Configuration
