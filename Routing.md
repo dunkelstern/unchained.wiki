@@ -1,5 +1,3 @@
-# Routing
-
 Routing is used to map a Response Handler to a request URL. Static Webservers used to map the paths on disk to URLs in a more or less one to one mapping. This obviously won't work for a modern Web framework so a set of rules is defined to map a URL to a Response Handler class.
 
 ## Route definitions
