@@ -11,19 +11,19 @@ The aim of this framework is implementing a complete Web-Application stack in Sw
     - Web application structure
     - Configuration
     - Response Handler
-2. [Installation](install.html)
+2. [Installation](Installation)
     - Swift
     - External dependencies
     - Socket support library
-3. [Configuration](config.html)
-4. [Routing](routing.html)
+3. [Configuration](Configuration)
+4. [Routing](Routing)
     - Route definitions
     - Request handler
     - Route reversing
-5. [Middleware](middleware.html)
+5. [Middleware](Middleware)
     - What is middleware
     - Available middleware in Unchained core
-6. [Response handler](responsehandler.html)
+6. [Response handler](Responsehandler)
     - Structure
     - CSRF protection
     - HTTPRequest
@@ -31,5 +31,5 @@ The aim of this framework is implementing a complete Web-Application stack in Sw
     - SocketData
     - Predefined Response Classes
     - Predefined Response Handlers
-7. TODO: [Database layer](database.html)
-8. [Roadmap](roadmap.html)
+7. TODO: Database layer
+8. [Roadmap](Roadmap)
