@@ -1,5 +1,3 @@
-# Quickstart
-
 This document is a very rough overview of how to start a new project with Unchained. When you complete the following steps you'll have a working web application you may deploy to a server.
 
 ## Installation
