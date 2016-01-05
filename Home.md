@@ -1,5 +1,3 @@
-# Unchained a Swift-Web-Framework
-
 Welcome to Unchained, a simple Swift-Web-Framework with a structure that is similar to [Django](http://djangoproject.com).
 
 The aim of this framework is implementing a complete Web-Application stack in Swift. Because of the very beta nature of Swift on Linux this is currently not one hundred percent possible, so a simple socket abstraction is used underneath the Swift layer.
