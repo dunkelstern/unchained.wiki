@@ -135,9 +135,9 @@ Run the server by calling that binary. On Linux the binary will be completely st
 And if you call the index from a webbrowser (or curl):
 
 ~~~
-2016-01-04T18:33:51Z [DEBUG]: GET /login, SessionMiddleware modified request
-2016-01-04T18:33:51Z [INFO ]: GET /login, 200 OK, login
-2016-01-04T18:33:51Z [DEBUG]: GET /login, SessionMiddleware modified response
+2016-01-04T18:33:51Z [DEBUG]: GET /, SessionMiddleware modified request
+2016-01-04T18:33:51Z [INFO ]: GET /, 200 OK, index
+2016-01-04T18:33:51Z [DEBUG]: GET /, SessionMiddleware modified response
 ~~~
 
 As you can see the session middleware just created a fresh session for the user and sent a cookie with the session ID to the browser too.
