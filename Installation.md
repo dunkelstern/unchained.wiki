@@ -24,7 +24,7 @@ On OSX you'll need the Xcode command line tools and just `libpcre`, fetch it wit
 
 ~~~bash
 xcode-select --install
-brew install libpcre
+brew install pcre
 ~~~
 
 ## Socket support library
