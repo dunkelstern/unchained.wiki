@@ -10,7 +10,9 @@ Go to the [Swift Download Page](https://swift.org/download/) and fetch a Swift s
 
 Just follow the installation instructions on the download page.
 
-As we have no method of disabling targets in the Swift package manifests you'll need the [XCTest framework](https://github.com/apple/swift-corelibs-xctest) from Apple installed, just follow the instructions in the readme for Linux. This is not working for OSX at the time of this writing, I'll submit a pull request for that later.
+As we have no method of disabling targets in the Swift package manifests you'll need the [XCTest framework](https://github.com/apple/swift-corelibs-xctest) from Apple installed, just follow the instructions in the readme for Linux.
+
+This is not working for OSX at the time of this writing, I have submitted a pull request, meanwhile use https://github.com/dunkelstern/swift-corelibs-xctest for OSX.
 
 ## External dependencies
 
